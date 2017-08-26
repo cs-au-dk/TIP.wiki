@@ -1,33 +1,11 @@
 # Exercise 1
 
 1. Implement the missing part (i.e. the `visit` method) of the `TypeAnalysis` class in the TIP implementation. (Hint: use pattern matching on node and invoke `unifyAndRecord` for the associated constraints.)
-2. Explain how the `unify` method in `UnionFindSolver` works. (An important part of this is an invariant about which terms can be roots.)
+2. Explain what happens in `UnionFindSolver` and `TypeAnalysis` if analyzing a program with recursive types.
 
 # Exercise 2
 
-We extend the tiny imperative language with array operations. Array values are constructed using the expression syntax:
-
-    { E1, E2, ..., Ek }
-
-(for k= 0) and individual elements are accessed using the expression syntax:
-
-    E1[E2]
-
-The type system is extended with a corresponding array type constructor:
-
-    t ? t[]
-
-1. Define appropriate type constraints for arrays.
-2. Extend the TIP implementation (including the parser and type analysis) with support for arrays.
-
-As a test program, infer the type of `z` in the following program:
-```
-    var x,y,z;
-    x = {2,4,8,16,32,64};
-    y = x[x[3]];
-    z = {{},x};
-    z[1][2] = y;
-```
+Implement your solution to Exercise 3.13 (about TIP with arrays).
 
 # Exercise 3
 
