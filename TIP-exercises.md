@@ -1,6 +1,6 @@
 # Exercise 1
 
-1. Implement the missing part (i.e. the `visit` method) of the `TypeAnalysis` class in the TIP implementation. (Hint: use pattern matching on node and invoke `unifyAndRecord` for the associated constraints.)
+1. Implement the missing part (i.e. the `visit` method) of the `TypeAnalysis` class in the TIP implementation. (Hint: use pattern matching on node and invoke `unify` for the associated constraints.)
 2. Explain what happens in `UnionFindSolver` and `TypeAnalysis` if analyzing a program with recursive types.
 
 # Exercise 2
