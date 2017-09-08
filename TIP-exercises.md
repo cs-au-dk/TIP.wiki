@@ -9,7 +9,7 @@ Implement your solution to Exercise 3.13 (about TIP with arrays).
 
 # Exercise 3
 
-Implement a method in TIP that can check whether an operation as defined in the `absPlus`, `absMinus`, etc. tables in `SignLattice` in `SpecificLattice.scala` is monotone. (Optional: add a test script to test that all the tables in `SignLattice` are monotone.)
+Implement a method in TIP that can check whether an operation as defined in the `absPlus`, `absMinus`, etc. tables in `SignLattice` in `SignLattice.scala` is monotone. (Optional: add a test script to test that all the tables in `SignLattice` are monotone.)
 
 # Exercise 4
 
