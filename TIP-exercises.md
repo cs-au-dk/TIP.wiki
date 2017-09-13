@@ -13,7 +13,7 @@ Implement a method in TIP that can check whether an operation as defined in the 
 
 # Exercise 4
 
-Implement the `transfer` method in the `IntraprocSignAnalysisTransferFunctions` class. (Expected: around 25 lines of code.)
+Implement the `transfer` method in the `IntraprocSignAnalysisFunctions` class. (Expected: around 3 lines of code.)
 
 # Exercise 5
 
