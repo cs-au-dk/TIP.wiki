@@ -48,7 +48,7 @@ Finish the implementation of the `widen` method in `IntervalAnalysisWorklistSolv
 
 Implement the two missing parts in `InterprocSignAnalysisFunctions`.
 
-Notice that this implementation of sign analysis uses the _lifted _abstract state lattice, where the bottom element represents "unreachable". (Thereby the lattice can also be used for context sensitive analysis.)
+Notice that this implementation of sign analysis uses the _lifted_ abstract state lattice, where the bottom element represents "unreachable". (Thereby the lattice can also be used for context sensitive analysis.)
 So don't forget that the entry of the main function is always reachable, and that function exits may be unreachable.
 
 # Exercise 12
