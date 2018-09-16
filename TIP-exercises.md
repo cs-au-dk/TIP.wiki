@@ -42,7 +42,7 @@ Assume we want to build an optimizing compiler for TIP. As part of this, we want
 
 # Exercise 10
 
-Finish the implementation of the `widen` method in `IntervalAnalysisWorklistSolverWithWidening`. (Expected: 13 lines of code.)
+Finish the implementation of the `widenInterval` method in `IntervalAnalysisWorklistSolverWithWidening`. (Expected: 1 line of code.)
 
 # Exercise 11
 
