@@ -43,8 +43,10 @@ Finish the implementation of the `widenInterval` method in `IntervalAnalysisWide
 
 Implement the two missing parts in `InterprocValueAnalysisFunctions`.
 
-Notice that this implementation of valuen analysis uses the _lifted_ abstract state lattice, where the bottom element represents "unreachable". (Thereby the lattice can also be used for context sensitive analysis.)
+Notice that this implementation of value analysis uses the _lifted_ abstract state lattice, where the bottom element represents "unreachable". (Thereby the lattice can also be used for context sensitive analysis.)
 So don't forget that the entry of the main function is always reachable, and that function exits may be unreachable.
+
+To be able to run the analysis, you need to insert your solution from Exercise 4 into `ValueAnalysisMisc.localTransfer` (for variable declarations and assignments). With this in place, you can run for example `SignAnalysis.Interprocedural.WorklistSolverWithReachability` (using `-sign iwlr` from the command line).
 
 # Exercise 12
 
