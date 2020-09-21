@@ -13,7 +13,7 @@ Implement a Scala method in the TIP project that can check whether an operation 
 
 # Exercise 4
 
-Implement the missing parts in the `localTransfer` method in the `SimpleSignAnalysis` class. (Expected: around 3 lines of code.)
+Implement the missing parts in the `localTransfer` method in the `SimpleSignAnalysis` class. (Expected: 2 lines of code.)
 
 # Exercise 5
 
