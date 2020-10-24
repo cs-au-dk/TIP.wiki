@@ -1,11 +1,11 @@
 # Exercise 1
 
-1. Implement the missing part (i.e. the `visit` method) of the `TypeAnalysis` class in the TIP implementation. (Hint: use pattern matching on `node` and invoke `unify` for the associated constraints.)
+1. Implement the missing part (i.e. the `visit` method) of the `TypeAnalysis` class in the TIP implementation. (Hint: use pattern matching on `node` and invoke `unify` for the associated constraints.) Then test it on some relevant TIP programs.
 2. Explain what happens in `UnionFindSolver` and `TypeAnalysis` if analyzing a program with recursive types.
 
 # Exercise 2
 
-Implement your solution to SPA Exercise 3.14 (about TIP with arrays).
+Implement your solution to SPA Exercise 3.17 (about TIP with arrays).
 
 # Exercise 3
 
@@ -14,30 +14,33 @@ Implement a Scala method in the TIP project that can check whether an operation 
 # Exercise 4
 
 Implement the missing parts in the `localTransfer` method in the `SimpleSignAnalysis` class. (Expected: 2 lines of code.)
+Then test the analysis on some relevant TIP programs.
 
 # Exercise 5
 
 Implement the class `PowersetLattice` in `GenericLattices.scala`. (A simple solution requires only 2 lines of code.)
+This code is needed for some of the exercises below.
 
 # Exercise 6
 
-Implement the missing parts in `LiveVarsAnalysis`.
+Implement the missing parts in `LiveVarsAnalysis`, and test the analysis on some relevant TIP programs.
 
 # Exercise 7
 
-Implement the reaching definitions analysis (this can be done with around 50 lines of code). 
+Implement the reaching definitions analysis (this can be done with around 50 lines of code), and test it on some relevant TIP programs.
 
 # Exercise 8
 
-Implement the very busy expressions analysis.
+Implement the very busy expressions analysis, and test it on some relevant TIP programs.
 
 # Exercise 9
 
-Implement and test the analysis from SPA Exercise 5.36.
+Implement and test the analysis from SPA Exercise 5.35.
 
 # Exercise 10
 
 Finish the implementation of the `widenInterval` method in `IntervalAnalysisWidening`. (Expected: 1 line of code.)
+Them test the analysis on some relevant TIP programs.
 
 # Exercise 11
 
@@ -50,12 +53,12 @@ To be able to run the analysis, you need to insert your solution from Exercise 4
 
 # Exercise 12
 
-`ControlFlowAnalysis.scala` contains a partial implementation of the control flow analysis for TIP, using `CubicSolver`. Implement the missing parts of `ControlFlowAnalysis`.
+`ControlFlowAnalysis.scala` contains a partial implementation of the control flow analysis for TIP, using `CubicSolver`. Implement the missing parts of `ControlFlowAnalysis`, and test it on some relevant TIP programs.
 
 # Exercise 13
 
-Implement the missing parts in `AndersenAnalysis`.
+Implement the missing parts in `AndersenAnalysis` and test it on some relevant TIP programs.
 
 # Exercise 14
 
-Implement the missing parts in `SteensgaardAnalysis`.
+Implement the missing parts in `SteensgaardAnalysis` and test it on some relevant TIP programs.
