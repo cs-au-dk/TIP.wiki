@@ -5,7 +5,7 @@
 
 # Exercise 2
 
-Implement your solution to SPA Exercise 3.17 (about TIP with arrays).
+Implement your solution to SPA Exercise 3.21 (about TIP with arrays).
 
 # Exercise 3
 
